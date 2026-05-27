@@ -16,6 +16,7 @@ form-validation/
 │   │   ├── FormField.jsx        # Reusable input + error message wrapper
 │   │   ├── SubmitButton.jsx     # Disabled/loading/retry-aware button
 │   │   └── StatusBanner.jsx     # Global success / error banner
+│   │   └── PasswordStrength.jsx     # Global success / error banner
 │   │
 │   ├── hooks/
 │   │   ├── useFormState.js      # useState for values, errors, touched
