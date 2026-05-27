@@ -27,7 +27,7 @@ export function useAsyncValidation(
     } finally {
       if (activeRef.current) setChecking(false);
     }
-  }, []); // eslint-disable-line react-hooks/exhaustive-deps
+  }, []);
 
   useEffect(() => {
     debouncedRef.current = debounce(check, 600);
@@ -54,5 +54,5 @@ export function useAsyncValidation(
       setChecking(false);
       setUsernameAvailable(false);
     };
-  }, [username]); // eslint-disable-line react-hooks/exhaustive-deps
+  }, [username]); 
 }
